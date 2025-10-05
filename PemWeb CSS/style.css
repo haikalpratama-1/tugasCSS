@@ -1,0 +1,54 @@
+/* Mengatur gaya umum untuk seluruh halaman */
+body {
+    font-family: sans-serif;
+    background-color: #f5e6d3; /* Warna coklat muda lembut */
+    color: #333; /* Warna teks netral */
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+/* Heading utama */
+h1 {
+    color: blue; /* Coklat tua elegan */
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Paragraf */
+p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    background-color: #fff8f0; /* Warna krem lembut */
+    padding: 10px 15px;
+    border-left: 5px solid #8d6e63; /* Aksen coklat di sisi kiri paragraf */
+    border-radius: 8px;
+}
+
+/* Tautan (link) */
+a {
+    color: #5d4037; /* Coklat sedang */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #3e2723; /* Lebih gelap saat hover */
+    text-decoration: underline;
+}
+
+/* Gambar profil atau hobi */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+/* Efek hover pada gambar */
+img:hover {
+    transform: scale(1.05);
+}
